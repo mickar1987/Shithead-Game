@@ -173,7 +173,7 @@ async function saveUser(username, data) {
 // The bet is taken from the player when the game starts (held by the house).
 // At game end the player gets back bet + delta. An unfinished game = loss (house keeps the bet).
 // House balance = Σ(−delta) of finished bets + Σ(bet) of open/abandoned bets — computed from bot_bets.
-const BOT_BET_AMOUNTS = [50, 100, 200, 500];
+const BOT_BET_AMOUNTS = [100, 200, 500, 1000];
 const BOT_BET_STALE_MS = 6 * 60 * 60 * 1000; // open longer than this = abandoned
 
 // Player's coin delta by finishing place — same rule as online games (settleCoins)

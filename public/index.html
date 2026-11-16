@@ -750,7 +750,7 @@
         <button onclick="showMenu('menuBasra')" class="setup-btn" style="font-size:1.1rem;padding:14px;" id="btn_basra">Basra</button>
         <button onclick="showMenu('menuAuth')" class="setup-btn" id="mainAuthBtn" id2="btn_account" style="background:rgba(255,255,255,0.08);border:1px solid rgba(255,255,255,0.2);color:rgba(255,255,255,0.7);font-size:0.85rem;padding:8px;margin-top:4px;">👤 חשבון / התחבר</button>
     </div>
-    <div id="appVersionEl" style="position:absolute;bottom:12px;width:100%;text-align:center;color:rgba(255,255,255,0.25);font-size:11px;letter-spacing:1px;">v4.387</div>
+    <div id="appVersionEl" style="position:absolute;bottom:12px;width:100%;text-align:center;color:rgba(255,255,255,0.25);font-size:11px;letter-spacing:1px;">v4.388</div>
 
     <!-- Shithead sub-menu -->
     <div id="menuShithead" class="setup-grid hidden">
@@ -764,12 +764,12 @@
     <div id="menuVsAI" class="setup-grid hidden">
         <div class="setup-back" onclick="showMenu('menuShithead')"><span class="back-txt">← Back</span></div>
         <div style="font-size:11px;color:rgba(255,255,255,0.4);letter-spacing:1px;"><span id="lbl_aiBet">הימור למשחק</span></div>
-        <div style="display:flex;gap:6px;justify-content:center;width:100%;max-width:280px;flex-wrap:wrap;">
-            <button onclick="setAIBet(0)" id="aiBetBtn0" class="setup-btn" style="flex:1;min-width:50px;font-size:0.8rem;padding:8px 2px;border-color:var(--gold);">ללא</button>
-            <button onclick="setAIBet(50)" id="aiBetBtn50" class="setup-btn" style="flex:1;min-width:50px;font-size:0.8rem;padding:8px 2px;"><span style="display:inline-flex;align-items:center;justify-content:center;width:16px;height:16px;border-radius:50%;background:radial-gradient(circle at 35% 35%, #ffe066, #f5a623 60%, #b8760a);border:1.5px solid #f5c842;box-shadow:0 1px 3px rgba(245,168,35,0.4);font-size:8px;font-weight:900;color:#7a4a00;font-family:Georgia,serif;font-style:italic;vertical-align:middle;">C</span>50</button>
-            <button onclick="setAIBet(100)" id="aiBetBtn100" class="setup-btn" style="flex:1;min-width:50px;font-size:0.8rem;padding:8px 2px;"><span style="display:inline-flex;align-items:center;justify-content:center;width:16px;height:16px;border-radius:50%;background:radial-gradient(circle at 35% 35%, #ffe066, #f5a623 60%, #b8760a);border:1.5px solid #f5c842;box-shadow:0 1px 3px rgba(245,168,35,0.4);font-size:8px;font-weight:900;color:#7a4a00;font-family:Georgia,serif;font-style:italic;vertical-align:middle;">C</span>100</button>
-            <button onclick="setAIBet(200)" id="aiBetBtn200" class="setup-btn" style="flex:1;min-width:50px;font-size:0.8rem;padding:8px 2px;"><span style="display:inline-flex;align-items:center;justify-content:center;width:16px;height:16px;border-radius:50%;background:radial-gradient(circle at 35% 35%, #ffe066, #f5a623 60%, #b8760a);border:1.5px solid #f5c842;box-shadow:0 1px 3px rgba(245,168,35,0.4);font-size:8px;font-weight:900;color:#7a4a00;font-family:Georgia,serif;font-style:italic;vertical-align:middle;">C</span>200</button>
-            <button onclick="setAIBet(500)" id="aiBetBtn500" class="setup-btn" style="flex:1;min-width:50px;font-size:0.8rem;padding:8px 2px;"><span style="display:inline-flex;align-items:center;justify-content:center;width:16px;height:16px;border-radius:50%;background:radial-gradient(circle at 35% 35%, #ffe066, #f5a623 60%, #b8760a);border:1.5px solid #f5c842;box-shadow:0 1px 3px rgba(245,168,35,0.4);font-size:8px;font-weight:900;color:#7a4a00;font-family:Georgia,serif;font-style:italic;vertical-align:middle;">C</span>500</button>
+        <div style="display:flex;gap:4px;justify-content:center;width:100%;max-width:300px;flex-wrap:nowrap;">
+            <button onclick="setAIBet(0)" id="aiBetBtn0" class="setup-btn" style="flex:1;min-width:0;font-size:0.75rem;padding:8px 1px;white-space:nowrap;display:flex;align-items:center;justify-content:center;gap:2px;border-color:var(--gold);">ללא</button>
+            <button onclick="setAIBet(100)" id="aiBetBtn100" class="setup-btn" style="flex:1;min-width:0;font-size:0.75rem;padding:8px 1px;white-space:nowrap;display:flex;align-items:center;justify-content:center;gap:2px;"><span style="display:inline-flex;align-items:center;justify-content:center;width:13px;height:13px;flex-shrink:0;border-radius:50%;background:radial-gradient(circle at 35% 35%, #ffe066, #f5a623 60%, #b8760a);border:1.5px solid #f5c842;box-shadow:0 1px 3px rgba(245,168,35,0.4);font-size:7px;font-weight:900;color:#7a4a00;font-family:Georgia,serif;font-style:italic;vertical-align:middle;">C</span>100</button>
+            <button onclick="setAIBet(200)" id="aiBetBtn200" class="setup-btn" style="flex:1;min-width:0;font-size:0.75rem;padding:8px 1px;white-space:nowrap;display:flex;align-items:center;justify-content:center;gap:2px;"><span style="display:inline-flex;align-items:center;justify-content:center;width:13px;height:13px;flex-shrink:0;border-radius:50%;background:radial-gradient(circle at 35% 35%, #ffe066, #f5a623 60%, #b8760a);border:1.5px solid #f5c842;box-shadow:0 1px 3px rgba(245,168,35,0.4);font-size:7px;font-weight:900;color:#7a4a00;font-family:Georgia,serif;font-style:italic;vertical-align:middle;">C</span>200</button>
+            <button onclick="setAIBet(500)" id="aiBetBtn500" class="setup-btn" style="flex:1;min-width:0;font-size:0.75rem;padding:8px 1px;white-space:nowrap;display:flex;align-items:center;justify-content:center;gap:2px;"><span style="display:inline-flex;align-items:center;justify-content:center;width:13px;height:13px;flex-shrink:0;border-radius:50%;background:radial-gradient(circle at 35% 35%, #ffe066, #f5a623 60%, #b8760a);border:1.5px solid #f5c842;box-shadow:0 1px 3px rgba(245,168,35,0.4);font-size:7px;font-weight:900;color:#7a4a00;font-family:Georgia,serif;font-style:italic;vertical-align:middle;">C</span>500</button>
+            <button onclick="setAIBet(1000)" id="aiBetBtn1000" class="setup-btn" style="flex:1;min-width:0;font-size:0.75rem;padding:8px 1px;white-space:nowrap;display:flex;align-items:center;justify-content:center;gap:2px;"><span style="display:inline-flex;align-items:center;justify-content:center;width:13px;height:13px;flex-shrink:0;border-radius:50%;background:radial-gradient(circle at 35% 35%, #ffe066, #f5a623 60%, #b8760a);border:1.5px solid #f5c842;box-shadow:0 1px 3px rgba(245,168,35,0.4);font-size:7px;font-weight:900;color:#7a4a00;font-family:Georgia,serif;font-style:italic;vertical-align:middle;">C</span>1000</button>
         </div>
         <div id="aiBetWarning" style="font-size:11px;color:#f87171;min-height:14px;"></div>
         <button onclick="startGame(2)" class="setup-btn" id="btn_p2ai">2 Players</button>
@@ -796,12 +796,12 @@
             <button onclick="setTimer(0)"  id="timerBtn0"  class="setup-btn" style="flex:1;font-size:0.8rem;padding:10px 4px;">♾</button>
         </div>
         <div style="font-size:11px;color:rgba(255,255,255,0.4);letter-spacing:1px;margin-top:8px;"><span id="lbl_bet">הימור למשחק</span></div>
-        <div style="display:flex;gap:6px;justify-content:center;width:100%;max-width:280px;flex-wrap:wrap;">
-            <button onclick="setBet(0)"   id="betBtn0"   class="setup-btn" style="flex:1;min-width:50px;font-size:0.8rem;padding:8px 2px;border-color:var(--gold);">ללא</button>
-            <button onclick="setBet(50)"  id="betBtn50"  class="setup-btn" style="flex:1;min-width:50px;font-size:0.8rem;padding:8px 2px;"><span style="display:inline-flex;align-items:center;justify-content:center;width:16px;height:16px;border-radius:50%;background:radial-gradient(circle at 35% 35%, #ffe066, #f5a623 60%, #b8760a);border:1.5px solid #f5c842;box-shadow:0 1px 3px rgba(245,168,35,0.4);font-size:8px;font-weight:900;color:#7a4a00;font-family:Georgia,serif;font-style:italic;vertical-align:middle;">C</span>50</button>
-            <button onclick="setBet(100)" id="betBtn100" class="setup-btn" style="flex:1;min-width:50px;font-size:0.8rem;padding:8px 2px;"><span style="display:inline-flex;align-items:center;justify-content:center;width:16px;height:16px;border-radius:50%;background:radial-gradient(circle at 35% 35%, #ffe066, #f5a623 60%, #b8760a);border:1.5px solid #f5c842;box-shadow:0 1px 3px rgba(245,168,35,0.4);font-size:8px;font-weight:900;color:#7a4a00;font-family:Georgia,serif;font-style:italic;vertical-align:middle;">C</span>100</button>
-            <button onclick="setBet(200)" id="betBtn200" class="setup-btn" style="flex:1;min-width:50px;font-size:0.8rem;padding:8px 2px;"><span style="display:inline-flex;align-items:center;justify-content:center;width:16px;height:16px;border-radius:50%;background:radial-gradient(circle at 35% 35%, #ffe066, #f5a623 60%, #b8760a);border:1.5px solid #f5c842;box-shadow:0 1px 3px rgba(245,168,35,0.4);font-size:8px;font-weight:900;color:#7a4a00;font-family:Georgia,serif;font-style:italic;vertical-align:middle;">C</span>200</button>
-            <button onclick="setBet(500)" id="betBtn500" class="setup-btn" style="flex:1;min-width:50px;font-size:0.8rem;padding:8px 2px;"><span style="display:inline-flex;align-items:center;justify-content:center;width:16px;height:16px;border-radius:50%;background:radial-gradient(circle at 35% 35%, #ffe066, #f5a623 60%, #b8760a);border:1.5px solid #f5c842;box-shadow:0 1px 3px rgba(245,168,35,0.4);font-size:8px;font-weight:900;color:#7a4a00;font-family:Georgia,serif;font-style:italic;vertical-align:middle;">C</span>500</button>
+        <div style="display:flex;gap:4px;justify-content:center;width:100%;max-width:300px;flex-wrap:nowrap;">
+            <button onclick="setBet(0)"   id="betBtn0"   class="setup-btn" style="flex:1;min-width:0;font-size:0.75rem;padding:8px 1px;white-space:nowrap;display:flex;align-items:center;justify-content:center;gap:2px;border-color:var(--gold);">ללא</button>
+            <button onclick="setBet(100)" id="betBtn100" class="setup-btn" style="flex:1;min-width:0;font-size:0.75rem;padding:8px 1px;white-space:nowrap;display:flex;align-items:center;justify-content:center;gap:2px;"><span style="display:inline-flex;align-items:center;justify-content:center;width:13px;height:13px;flex-shrink:0;border-radius:50%;background:radial-gradient(circle at 35% 35%, #ffe066, #f5a623 60%, #b8760a);border:1.5px solid #f5c842;box-shadow:0 1px 3px rgba(245,168,35,0.4);font-size:7px;font-weight:900;color:#7a4a00;font-family:Georgia,serif;font-style:italic;vertical-align:middle;">C</span>100</button>
+            <button onclick="setBet(200)" id="betBtn200" class="setup-btn" style="flex:1;min-width:0;font-size:0.75rem;padding:8px 1px;white-space:nowrap;display:flex;align-items:center;justify-content:center;gap:2px;"><span style="display:inline-flex;align-items:center;justify-content:center;width:13px;height:13px;flex-shrink:0;border-radius:50%;background:radial-gradient(circle at 35% 35%, #ffe066, #f5a623 60%, #b8760a);border:1.5px solid #f5c842;box-shadow:0 1px 3px rgba(245,168,35,0.4);font-size:7px;font-weight:900;color:#7a4a00;font-family:Georgia,serif;font-style:italic;vertical-align:middle;">C</span>200</button>
+            <button onclick="setBet(500)" id="betBtn500" class="setup-btn" style="flex:1;min-width:0;font-size:0.75rem;padding:8px 1px;white-space:nowrap;display:flex;align-items:center;justify-content:center;gap:2px;"><span style="display:inline-flex;align-items:center;justify-content:center;width:13px;height:13px;flex-shrink:0;border-radius:50%;background:radial-gradient(circle at 35% 35%, #ffe066, #f5a623 60%, #b8760a);border:1.5px solid #f5c842;box-shadow:0 1px 3px rgba(245,168,35,0.4);font-size:7px;font-weight:900;color:#7a4a00;font-family:Georgia,serif;font-style:italic;vertical-align:middle;">C</span>500</button>
+            <button onclick="setBet(1000)" id="betBtn1000" class="setup-btn" style="flex:1;min-width:0;font-size:0.75rem;padding:8px 1px;white-space:nowrap;display:flex;align-items:center;justify-content:center;gap:2px;"><span style="display:inline-flex;align-items:center;justify-content:center;width:13px;height:13px;flex-shrink:0;border-radius:50%;background:radial-gradient(circle at 35% 35%, #ffe066, #f5a623 60%, #b8760a);border:1.5px solid #f5c842;box-shadow:0 1px 3px rgba(245,168,35,0.4);font-size:7px;font-weight:900;color:#7a4a00;font-family:Georgia,serif;font-style:italic;vertical-align:middle;">C</span>1000</button>
         </div>
         <div id="betWarning" style="font-size:11px;color:#f87171;min-height:14px;"></div>
         <div style="font-size:11px;color:rgba(255,255,255,0.4);letter-spacing:1px;margin-top:8px;"><span id="lbl_winScore">ניקוד לניצחון</span></div>
@@ -870,12 +870,12 @@
             <button onclick="setBasraAIWinScore(220)" id="basraAIWinBtn220" class="setup-btn" style="flex:1;font-size:0.8rem;padding:10px 4px;">220</button>
         </div>
         <div style="font-size:11px;color:rgba(255,255,255,0.4);letter-spacing:1px;"><span id="lbl_basraAIBet">הימור למשחק</span></div>
-        <div style="display:flex;gap:6px;justify-content:center;width:100%;max-width:280px;flex-wrap:wrap;">
-            <button onclick="setBasraAIBet(0)" id="basraAIBetBtn0" class="setup-btn" style="flex:1;min-width:50px;font-size:0.8rem;padding:8px 2px;border-color:var(--gold);">ללא</button>
-            <button onclick="setBasraAIBet(50)" id="basraAIBetBtn50" class="setup-btn" style="flex:1;min-width:50px;font-size:0.8rem;padding:8px 2px;"><span style="display:inline-flex;align-items:center;justify-content:center;width:16px;height:16px;border-radius:50%;background:radial-gradient(circle at 35% 35%, #ffe066, #f5a623 60%, #b8760a);border:1.5px solid #f5c842;box-shadow:0 1px 3px rgba(245,168,35,0.4);font-size:8px;font-weight:900;color:#7a4a00;font-family:Georgia,serif;font-style:italic;vertical-align:middle;">C</span>50</button>
-            <button onclick="setBasraAIBet(100)" id="basraAIBetBtn100" class="setup-btn" style="flex:1;min-width:50px;font-size:0.8rem;padding:8px 2px;"><span style="display:inline-flex;align-items:center;justify-content:center;width:16px;height:16px;border-radius:50%;background:radial-gradient(circle at 35% 35%, #ffe066, #f5a623 60%, #b8760a);border:1.5px solid #f5c842;box-shadow:0 1px 3px rgba(245,168,35,0.4);font-size:8px;font-weight:900;color:#7a4a00;font-family:Georgia,serif;font-style:italic;vertical-align:middle;">C</span>100</button>
-            <button onclick="setBasraAIBet(200)" id="basraAIBetBtn200" class="setup-btn" style="flex:1;min-width:50px;font-size:0.8rem;padding:8px 2px;"><span style="display:inline-flex;align-items:center;justify-content:center;width:16px;height:16px;border-radius:50%;background:radial-gradient(circle at 35% 35%, #ffe066, #f5a623 60%, #b8760a);border:1.5px solid #f5c842;box-shadow:0 1px 3px rgba(245,168,35,0.4);font-size:8px;font-weight:900;color:#7a4a00;font-family:Georgia,serif;font-style:italic;vertical-align:middle;">C</span>200</button>
-            <button onclick="setBasraAIBet(500)" id="basraAIBetBtn500" class="setup-btn" style="flex:1;min-width:50px;font-size:0.8rem;padding:8px 2px;"><span style="display:inline-flex;align-items:center;justify-content:center;width:16px;height:16px;border-radius:50%;background:radial-gradient(circle at 35% 35%, #ffe066, #f5a623 60%, #b8760a);border:1.5px solid #f5c842;box-shadow:0 1px 3px rgba(245,168,35,0.4);font-size:8px;font-weight:900;color:#7a4a00;font-family:Georgia,serif;font-style:italic;vertical-align:middle;">C</span>500</button>
+        <div style="display:flex;gap:4px;justify-content:center;width:100%;max-width:300px;flex-wrap:nowrap;">
+            <button onclick="setBasraAIBet(0)" id="basraAIBetBtn0" class="setup-btn" style="flex:1;min-width:0;font-size:0.75rem;padding:8px 1px;white-space:nowrap;display:flex;align-items:center;justify-content:center;gap:2px;border-color:var(--gold);">ללא</button>
+            <button onclick="setBasraAIBet(100)" id="basraAIBetBtn100" class="setup-btn" style="flex:1;min-width:0;font-size:0.75rem;padding:8px 1px;white-space:nowrap;display:flex;align-items:center;justify-content:center;gap:2px;"><span style="display:inline-flex;align-items:center;justify-content:center;width:13px;height:13px;flex-shrink:0;border-radius:50%;background:radial-gradient(circle at 35% 35%, #ffe066, #f5a623 60%, #b8760a);border:1.5px solid #f5c842;box-shadow:0 1px 3px rgba(245,168,35,0.4);font-size:7px;font-weight:900;color:#7a4a00;font-family:Georgia,serif;font-style:italic;vertical-align:middle;">C</span>100</button>
+            <button onclick="setBasraAIBet(200)" id="basraAIBetBtn200" class="setup-btn" style="flex:1;min-width:0;font-size:0.75rem;padding:8px 1px;white-space:nowrap;display:flex;align-items:center;justify-content:center;gap:2px;"><span style="display:inline-flex;align-items:center;justify-content:center;width:13px;height:13px;flex-shrink:0;border-radius:50%;background:radial-gradient(circle at 35% 35%, #ffe066, #f5a623 60%, #b8760a);border:1.5px solid #f5c842;box-shadow:0 1px 3px rgba(245,168,35,0.4);font-size:7px;font-weight:900;color:#7a4a00;font-family:Georgia,serif;font-style:italic;vertical-align:middle;">C</span>200</button>
+            <button onclick="setBasraAIBet(500)" id="basraAIBetBtn500" class="setup-btn" style="flex:1;min-width:0;font-size:0.75rem;padding:8px 1px;white-space:nowrap;display:flex;align-items:center;justify-content:center;gap:2px;"><span style="display:inline-flex;align-items:center;justify-content:center;width:13px;height:13px;flex-shrink:0;border-radius:50%;background:radial-gradient(circle at 35% 35%, #ffe066, #f5a623 60%, #b8760a);border:1.5px solid #f5c842;box-shadow:0 1px 3px rgba(245,168,35,0.4);font-size:7px;font-weight:900;color:#7a4a00;font-family:Georgia,serif;font-style:italic;vertical-align:middle;">C</span>500</button>
+            <button onclick="setBasraAIBet(1000)" id="basraAIBetBtn1000" class="setup-btn" style="flex:1;min-width:0;font-size:0.75rem;padding:8px 1px;white-space:nowrap;display:flex;align-items:center;justify-content:center;gap:2px;"><span style="display:inline-flex;align-items:center;justify-content:center;width:13px;height:13px;flex-shrink:0;border-radius:50%;background:radial-gradient(circle at 35% 35%, #ffe066, #f5a623 60%, #b8760a);border:1.5px solid #f5c842;box-shadow:0 1px 3px rgba(245,168,35,0.4);font-size:7px;font-weight:900;color:#7a4a00;font-family:Georgia,serif;font-style:italic;vertical-align:middle;">C</span>1000</button>
         </div>
         <div id="basraAIBetWarning" style="font-size:11px;color:#f87171;min-height:14px;"></div>
         <button onclick="startBasraVsAI()" class="setup-btn" style="background:linear-gradient(135deg,#16a34a,#14532d);margin-top:8px;" id="btn_basraStartGame"><span id="btn_basraStart">▶ Start Game</span></button>
@@ -896,12 +896,12 @@
             <button onclick="setBasraRoomType('private')" id="basraRoomTypePrivate" class="setup-btn" style="flex:1;font-size:0.85rem;padding:10px 4px;">🔒 פרטי</button>
         </div>
         <div style="font-size:11px;color:rgba(255,255,255,0.4);letter-spacing:1px;margin-top:8px;"><span id="lbl_basraBet">Game Bet</span></div>
-        <div style="display:flex;gap:6px;justify-content:center;width:100%;max-width:280px;flex-wrap:wrap;">
-            <button onclick="setBasraBet(0)"   id="basraBetBtn0"   class="setup-btn" style="flex:1;min-width:50px;font-size:0.8rem;padding:8px 2px;border-color:var(--gold);">ללא</button>
-            <button onclick="setBasraBet(50)"  id="basraBetBtn50"  class="setup-btn" style="flex:1;min-width:50px;font-size:0.8rem;padding:8px 2px;"><span style="display:inline-flex;align-items:center;justify-content:center;width:16px;height:16px;border-radius:50%;background:radial-gradient(circle at 35% 35%, #ffe066, #f5a623 60%, #b8760a);border:1.5px solid #f5c842;box-shadow:0 1px 3px rgba(245,168,35,0.4);font-size:8px;font-weight:900;color:#7a4a00;font-family:Georgia,serif;font-style:italic;vertical-align:middle;">C</span>50</button>
-            <button onclick="setBasraBet(100)" id="basraBetBtn100" class="setup-btn" style="flex:1;min-width:50px;font-size:0.8rem;padding:8px 2px;"><span style="display:inline-flex;align-items:center;justify-content:center;width:16px;height:16px;border-radius:50%;background:radial-gradient(circle at 35% 35%, #ffe066, #f5a623 60%, #b8760a);border:1.5px solid #f5c842;box-shadow:0 1px 3px rgba(245,168,35,0.4);font-size:8px;font-weight:900;color:#7a4a00;font-family:Georgia,serif;font-style:italic;vertical-align:middle;">C</span>100</button>
-            <button onclick="setBasraBet(200)" id="basraBetBtn200" class="setup-btn" style="flex:1;min-width:50px;font-size:0.8rem;padding:8px 2px;"><span style="display:inline-flex;align-items:center;justify-content:center;width:16px;height:16px;border-radius:50%;background:radial-gradient(circle at 35% 35%, #ffe066, #f5a623 60%, #b8760a);border:1.5px solid #f5c842;box-shadow:0 1px 3px rgba(245,168,35,0.4);font-size:8px;font-weight:900;color:#7a4a00;font-family:Georgia,serif;font-style:italic;vertical-align:middle;">C</span>200</button>
-            <button onclick="setBasraBet(500)" id="basraBetBtn500" class="setup-btn" style="flex:1;min-width:50px;font-size:0.8rem;padding:8px 2px;"><span style="display:inline-flex;align-items:center;justify-content:center;width:16px;height:16px;border-radius:50%;background:radial-gradient(circle at 35% 35%, #ffe066, #f5a623 60%, #b8760a);border:1.5px solid #f5c842;box-shadow:0 1px 3px rgba(245,168,35,0.4);font-size:8px;font-weight:900;color:#7a4a00;font-family:Georgia,serif;font-style:italic;vertical-align:middle;">C</span>500</button>
+        <div style="display:flex;gap:4px;justify-content:center;width:100%;max-width:300px;flex-wrap:nowrap;">
+            <button onclick="setBasraBet(0)"   id="basraBetBtn0"   class="setup-btn" style="flex:1;min-width:0;font-size:0.75rem;padding:8px 1px;white-space:nowrap;display:flex;align-items:center;justify-content:center;gap:2px;border-color:var(--gold);">ללא</button>
+            <button onclick="setBasraBet(100)" id="basraBetBtn100" class="setup-btn" style="flex:1;min-width:0;font-size:0.75rem;padding:8px 1px;white-space:nowrap;display:flex;align-items:center;justify-content:center;gap:2px;"><span style="display:inline-flex;align-items:center;justify-content:center;width:13px;height:13px;flex-shrink:0;border-radius:50%;background:radial-gradient(circle at 35% 35%, #ffe066, #f5a623 60%, #b8760a);border:1.5px solid #f5c842;box-shadow:0 1px 3px rgba(245,168,35,0.4);font-size:7px;font-weight:900;color:#7a4a00;font-family:Georgia,serif;font-style:italic;vertical-align:middle;">C</span>100</button>
+            <button onclick="setBasraBet(200)" id="basraBetBtn200" class="setup-btn" style="flex:1;min-width:0;font-size:0.75rem;padding:8px 1px;white-space:nowrap;display:flex;align-items:center;justify-content:center;gap:2px;"><span style="display:inline-flex;align-items:center;justify-content:center;width:13px;height:13px;flex-shrink:0;border-radius:50%;background:radial-gradient(circle at 35% 35%, #ffe066, #f5a623 60%, #b8760a);border:1.5px solid #f5c842;box-shadow:0 1px 3px rgba(245,168,35,0.4);font-size:7px;font-weight:900;color:#7a4a00;font-family:Georgia,serif;font-style:italic;vertical-align:middle;">C</span>200</button>
+            <button onclick="setBasraBet(500)" id="basraBetBtn500" class="setup-btn" style="flex:1;min-width:0;font-size:0.75rem;padding:8px 1px;white-space:nowrap;display:flex;align-items:center;justify-content:center;gap:2px;"><span style="display:inline-flex;align-items:center;justify-content:center;width:13px;height:13px;flex-shrink:0;border-radius:50%;background:radial-gradient(circle at 35% 35%, #ffe066, #f5a623 60%, #b8760a);border:1.5px solid #f5c842;box-shadow:0 1px 3px rgba(245,168,35,0.4);font-size:7px;font-weight:900;color:#7a4a00;font-family:Georgia,serif;font-style:italic;vertical-align:middle;">C</span>500</button>
+            <button onclick="setBasraBet(1000)" id="basraBetBtn1000" class="setup-btn" style="flex:1;min-width:0;font-size:0.75rem;padding:8px 1px;white-space:nowrap;display:flex;align-items:center;justify-content:center;gap:2px;"><span style="display:inline-flex;align-items:center;justify-content:center;width:13px;height:13px;flex-shrink:0;border-radius:50%;background:radial-gradient(circle at 35% 35%, #ffe066, #f5a623 60%, #b8760a);border:1.5px solid #f5c842;box-shadow:0 1px 3px rgba(245,168,35,0.4);font-size:7px;font-weight:900;color:#7a4a00;font-family:Georgia,serif;font-style:italic;vertical-align:middle;">C</span>1000</button>
         </div>
         <div id="basraBetWarning" style="font-size:11px;color:#f87171;min-height:14px;"></div>
         <div style="font-size:11px;color:rgba(255,255,255,0.4);letter-spacing:1px;margin-top:8px;"><span id="lbl_basraTimer">Turn Timer</span></div>
@@ -1529,7 +1529,7 @@ function showToast(msg, duration = 900) {
             el.style.top = mid + 'px';
         }
     }
-    el.textContent = msg;
+    el.innerHTML = coinify(msg); // gold coin icon instead of the silver 🪙 emoji
     el.classList.add('show');
     clearTimeout(toastTimer);
     toastTimer = setTimeout(() => el.classList.remove('show'), duration);
@@ -3524,7 +3524,7 @@ function updateCoinsUI() {
         const tabs = document.getElementById('authTabs');
         const form = document.querySelectorAll('#authUsername,#authPin,#authPin2,#authSubmitBtn');
         if (loggedIn) loggedIn.classList.remove('hidden');
-        if (coinsDisp) coinsDisp.textContent = '🪙 ' + authUser.coins.toLocaleString() + H(' מטבעות',' coins');
+        if (coinsDisp) coinsDisp.innerHTML = coinify('🪙 ' + authUser.coins.toLocaleString() + H(' מטבעות',' coins'));
         if (tabs) tabs.style.display = 'none';
         form.forEach(el => el.classList.add('hidden'));
         const bigModeBtn = document.getElementById('btn_bigMode');
@@ -3800,6 +3800,24 @@ function logoutUser() {
     showToast(H('👋 התנתקת','👋 Logged out'));
 }
 
+// ── Remember the last bet per game + mode (survives closing the app) ──
+let _betRestoring = false;
+function _betSave(key, v) { if (_betRestoring) return; try { localStorage.setItem(key, String(v)); } catch(e) {} }
+// Re-select the saved bet; falls back to "none" (without overwriting the saved value) if not affordable
+function _betRestore(key, setter) {
+    let v = 0;
+    try { v = parseInt(localStorage.getItem(key)) || 0; } catch(e) {}
+    if (![0,100,200,500,1000].includes(v) || (v > 0 && (!authUser || (authUser.coins || 0) < v))) v = 0;
+    _betRestoring = true;
+    try { setter(v); } finally { _betRestoring = false; }
+}
+
+// ── Gold coin icon (the 🪙 emoji renders silver on iPhone) ──
+const COIN_HTML = '<span style="display:inline-flex;align-items:center;justify-content:center;width:14px;height:14px;border-radius:50%;background:radial-gradient(circle at 35% 35%, #ffe066, #f5a623 60%, #b8760a);border:1.5px solid #f5c842;font-size:7px;font-weight:900;color:#7a4a00;font-family:Georgia,serif;font-style:italic;vertical-align:middle;margin:0 2px;">C</span>';
+function coinify(text) {
+    return String(text).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])).replace(/🪙\s?/g, COIN_HTML);
+}
+
 // ── Bet selection ──
 function setBet(amount) {
     const errEl = document.getElementById('betWarning');
@@ -3809,12 +3827,13 @@ function setBet(amount) {
         return;
     }
     if (amount > 0 && authUser && authUser.coins < amount) {
-        if (errEl) errEl.textContent = `אין מספיק מטבעות (יש לך 🪙${authUser.coins})`;
+        if (errEl) errEl.innerHTML = coinify(`אין מספיק מטבעות (יש לך 🪙${authUser.coins})`);
         return;
     }
     selectedBet = amount;
-    if (errEl) errEl.textContent = amount > 0 ? H(`הימור: 🪙${amount} למשחק`,`Bet: 🪙${amount} per game`) : '';
-    ['0','50','100','200','500'].forEach(v => {
+    _betSave('betSel_shithead_online', amount);
+    if (errEl) errEl.innerHTML = amount > 0 ? coinify(H(`הימור: 🪙${amount} למשחק`,`Bet: 🪙${amount} per game`)) : '';
+    ['0','100','200','500','1000'].forEach(v => {
         const b = document.getElementById('betBtn' + v);
         if (b) b.style.borderColor = (parseInt(v) === amount) ? 'var(--gold)' : '';
     });
@@ -3826,18 +3845,18 @@ function _pickAIBet(amount, prefix, warnId) {
     const errEl = document.getElementById(warnId);
     if (amount > 0 && !authUser) { if (errEl) errEl.textContent = t('loginToPlay'); showMenu('menuAuth'); return null; }
     if (amount > 0 && authUser.coins < amount) {
-        if (errEl) errEl.textContent = H(`אין מספיק מטבעות (יש לך 🪙${authUser.coins})`, `Not enough coins (you have 🪙${authUser.coins})`);
+        if (errEl) errEl.innerHTML = coinify(H(`אין מספיק מטבעות (יש לך 🪙${authUser.coins})`, `Not enough coins (you have 🪙${authUser.coins})`));
         return null;
     }
-    if (errEl) errEl.textContent = amount > 0 ? H(`הימור: 🪙${amount} מול המחשב`, `Bet: 🪙${amount} vs computer`) : '';
-    ['0','50','100','200','500'].forEach(v => {
+    if (errEl) errEl.innerHTML = amount > 0 ? coinify(H(`הימור: 🪙${amount} מול המחשב`, `Bet: 🪙${amount} vs computer`)) : '';
+    ['0','100','200','500','1000'].forEach(v => {
         const b = document.getElementById(prefix + v);
         if (b) b.style.borderColor = (parseInt(v) === amount) ? 'var(--gold)' : '';
     });
     return amount;
 }
-function setAIBet(a) { const v = _pickAIBet(a, 'aiBetBtn', 'aiBetWarning'); if (v !== null) aiBet = v; }
-function setBasraAIBet(a) { const v = _pickAIBet(a, 'basraAIBetBtn', 'basraAIBetWarning'); if (v !== null) basraAIBet = v; }
+function setAIBet(a) { const v = _pickAIBet(a, 'aiBetBtn', 'aiBetWarning'); if (v !== null) { aiBet = v; _betSave('betSel_shithead_ai', v); } }
+function setBasraAIBet(a) { const v = _pickAIBet(a, 'basraAIBetBtn', 'basraAIBetWarning'); if (v !== null) { basraAIBet = v; _betSave('betSel_basra_ai', v); } }
 function _aiBetPrecheck(bet) {
     if (!bet) return true;
     if (!authUser?.username || !authUser?.token) { showToast(t('loginToPlay')); return false; }
@@ -3881,7 +3900,7 @@ function _finishShBotBet(place, abandon) {
         const idx = winnersOrder.indexOf(0);
         const cell = document.querySelectorAll('#leaderboardList .lb-row')[idx]?.querySelector('.lb-coins');
         const txt = d.delta === 0 ? '±0 🪙' : (d.delta > 0 ? '+' : '') + d.delta + ' 🪙';
-        if (cell) { cell.style.color = d.delta > 0 ? '#4ade80' : d.delta < 0 ? '#f87171' : 'rgba(255,255,255,0.5)'; cell.textContent = txt; }
+        if (cell) { cell.style.color = d.delta > 0 ? '#4ade80' : d.delta < 0 ? '#f87171' : 'rgba(255,255,255,0.5)'; cell.innerHTML = coinify(txt); }
         showToast(txt);
     }).catch(() => _offlineEnqueue('/api/botbet/finish', opts)); // retried when back online
 }
@@ -3897,6 +3916,8 @@ function showMenu(id) {
         return;
     }
     if (id === 'menuBasraVsAI') setTimeout(() => setBasraAIWinScore(basraAIWinScore || 120), 10);
+    if (id === 'menuBasraVsAI') _betRestore('betSel_basra_ai', setBasraAIBet);
+    if (id === 'menuVsAI') _betRestore('betSel_shithead_ai', setAIBet);
 
     fetchOnlineStats();
     refreshCoins();
@@ -3904,6 +3925,7 @@ function showMenu(id) {
         // Reset timer + player buttons every time we enter this menu
         selectedTimer = 0; timerSelected = false; selectedBet = 0;
         selectedRoomType = 'public';
+        _betRestore('betSel_shithead_online', setBet);
         ['0','10','20','40'].forEach(v => {
             const b = document.getElementById('timerBtn'+v);
             if (b) b.style.borderColor = '';
@@ -5792,7 +5814,8 @@ function setBasraRoomType(type) {
 }
 function setBasraBet(val) {
     selectedBasraBet = val;
-    [0,50,100,200,500].forEach(v => {
+    _betSave('betSel_basra_online', val);
+    [0,100,200,500,1000].forEach(v => {
         document.querySelectorAll('#basraBetBtn'+v).forEach(b => b.style.borderColor = v===val ? 'var(--gold)' : 'rgba(255,255,255,0.15)');
     });
     const warn = document.getElementById('basraBetWarning');
@@ -5890,7 +5913,7 @@ document.addEventListener('DOMContentLoaded', () => {
     // Run after DOM ready to highlight correct defaults
     setTimeout(() => {
         setBasraRoomType('public');
-        setBasraBet(0);
+        _betRestore('betSel_basra_online', setBasraBet);
         setBasraTimer(30);
         setBasraWinScore(120);
         setBasraAIWinScore(120);
@@ -7018,7 +7041,8 @@ function setBasraRoomType(type) {
 }
 function setBasraBet(val) {
     selectedBasraBet = val;
-    [0,50,100,200,500].forEach(v => {
+    _betSave('betSel_basra_online', val);
+    [0,100,200,500,1000].forEach(v => {
         document.querySelectorAll('#basraBetBtn'+v).forEach(b => b.style.borderColor = v===val ? 'var(--gold)' : 'rgba(255,255,255,0.15)');
     });
     const warn = document.getElementById('basraBetWarning');
@@ -7163,7 +7187,7 @@ function startBasraVsAI() {
     // Response handled by existing basraJoined + basraStart + basraState events
 }
 
-// ══ BASRA OFFLINE ENGINE v4.387 ══
+// ══ BASRA OFFLINE ENGINE v4.388 ══
 // Runs Basra vs AI entirely client-side when offline.
 // Ports all pure logic from basra-server.js and the bot from server.js.
 // Dispatches to the same socket.on handlers the online game uses via socket._callbacks.

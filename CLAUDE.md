@@ -22,4 +22,5 @@
 - Bet is taken when the game starts (`startBotBet`), settled once at the end (`finishBotBet`) — same payout rule as online (`botBetDelta`). Unfinished game = loss; open > 6h is marked abandoned.
 - Ledger + house balance = MongoDB `bot_bets` (no separate balance field). Shown on the admin page (`buildHouseHtml`).
 - Shithead (runs in browser): `POST /api/botbet/start` / `/api/botbet/finish`. Basra (runs on server): bet in `basraCreateVsAI`, settled in `recordBasraStats`; the finish endpoint refuses Basra bets.
+- Bets: 100/200/500/1000 (`BOT_BET_AMOUNTS` on server). Last choice saved per game+mode in localStorage `betSel_{shithead|basra}_{ai|online}`.
 - Restore point before this feature: `backups/v4.385`.
