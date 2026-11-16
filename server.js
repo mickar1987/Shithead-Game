@@ -1759,7 +1759,8 @@ function doBotTurn(room) {
     }, 1200);
 }
 
-function nextTurn(room, skips = 1) {
+// eightBy: slot that played the 8(s) — the skip stops when it reaches them (it's their turn)
+function nextTurn(room, skips = 1, eightBy = null) {
     if (room.gameOver) return;
     const n = room.playerCount;
     for (let i = 0; i < skips; i++) {
@@ -1769,6 +1770,7 @@ function nextTurn(room, skips = 1) {
             attempts++;
             if (attempts > n) break;
         } while (room.slots[room.currentPlayer].finished);
+        if (eightBy !== null && room.currentPlayer === eightBy) break;
     }
     emitStateToAll(room);
     startTurnTimer(room);
@@ -1833,7 +1835,7 @@ function executeMove(room, playerIdx, cards) {
         room.lastPlayerIdx = null;
         room.interruptEarned = false;
     }
-    nextTurn(room, skips);
+    nextTurn(room, skips, r === '8' ? playerIdx : null);
 }
 
 // ══════════════════════════════════════════════
@@ -2221,7 +2223,7 @@ io.on('connection', (socket) => {
                 // If interrupt was with 8, apply the additional skips
                 if (topR === '8') {
                     // cards.length = number of 8s added in THIS interrupt
-                    nextTurn(room, cards.length);
+                    nextTurn(room, cards.length, slotIdx);
                 }
                 // Open interrupt window again so player can keep adding 8s
                 room.interruptWindow = true;
