@@ -1821,7 +1821,8 @@ function executeMove(room, playerIdx, cards) {
     checkWin(room, playerIdx);
     if (room.slots[playerIdx].finished) { nextTurn(room); return; }
 
-    const skips = r === '8' ? cards.length : 1;
+    // 8 = skip: each 8 skips one player (same rule as vs computer: played.length + 1 steps)
+    const skips = r === '8' ? cards.length + 1 : 1;
 
     // Open interrupt window only if player played ALL same-rank cards they had before drawing
     if (r !== '10' && remainingSameRankBeforeDraw === 0) {
@@ -2221,7 +2222,8 @@ io.on('connection', (socket) => {
                 checkWin(room, slotIdx);
                 if (room.slots[slotIdx].finished) { nextTurn(room); return; }
                 // If interrupt was with 8, apply the additional skips
-                if (topR === '8') {
+                // (if the skip already came back to this player, the chain is over — it stays their turn)
+                if (topR === '8' && room.currentPlayer !== slotIdx) {
                     // cards.length = number of 8s added in THIS interrupt
                     nextTurn(room, cards.length, slotIdx);
                 }
