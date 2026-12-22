@@ -750,7 +750,7 @@
         <button onclick="showMenu('menuBasra')" class="setup-btn" style="font-size:1.1rem;padding:14px;" id="btn_basra">Basra</button>
         <button onclick="showMenu('menuAuth')" class="setup-btn" id="mainAuthBtn" id2="btn_account" style="background:rgba(255,255,255,0.08);border:1px solid rgba(255,255,255,0.2);color:rgba(255,255,255,0.7);font-size:0.85rem;padding:8px;margin-top:4px;">👤 חשבון / התחבר</button>
     </div>
-    <div id="appVersionEl" style="position:absolute;bottom:12px;width:100%;text-align:center;color:rgba(255,255,255,0.25);font-size:11px;letter-spacing:1px;">v4.391</div>
+    <div id="appVersionEl" style="position:absolute;bottom:12px;width:100%;text-align:center;color:rgba(255,255,255,0.25);font-size:11px;letter-spacing:1px;">v4.392</div>
 
     <!-- Shithead sub-menu -->
     <div id="menuShithead" class="setup-grid hidden">
@@ -7190,7 +7190,7 @@ function startBasraVsAI() {
     // Response handled by existing basraJoined + basraStart + basraState events
 }
 
-// ══ BASRA OFFLINE ENGINE v4.391 ══
+// ══ BASRA OFFLINE ENGINE v4.392 ══
 // Runs Basra vs AI entirely client-side when offline.
 // Ports all pure logic from basra-server.js and the bot from server.js.
 // Dispatches to the same socket.on handlers the online game uses via socket._callbacks.
@@ -7256,7 +7256,7 @@ function _bPlayCard(room,si,cardStr,capIdxs,alreadyRemoved){
     if(!alreadyRemoved){const i=p.hand.indexOf(cardStr);if(i===-1)return{ok:false};p.hand.splice(i,1);}
     const rank=_bR(cardStr),tc=room.tableCards;let cg=[];
     if(capIdxs&&capIdxs.length>0){
-        if(_bIsJ(cardStr)||_bIs7d(cardStr))cg=tc.slice();
+        if(_bIsJ(cardStr)||_bIs7d(cardStr)||(tc.length===1&&_bIs7d(tc[0])))cg=tc.slice(); // lone 7♦: any card captures it
         else if(rank==='Q'||rank==='K')cg=tc.filter(c=>_bR(c)===rank);
         else cg=capIdxs.map(i=>tc[i]).filter(Boolean);
     }else if(_bIsJ(cardStr)||_bIs7d(cardStr))cg=tc.slice();
@@ -7434,6 +7434,7 @@ function _bBotMove(room,emit){
 
 function _bAdvanceTurn(room,emit){
     if(room.gameOver)return;
+    room.specialReplacements=[]; // a card was played — opening-table J/7♦ replacement is over for this round
     const allEmpty=room.slots.every(s=>s.hand.length===0);
     if(allEmpty){
         if(room.deck.length>0){
@@ -7606,8 +7607,8 @@ function _bSwitchToOffline(){
         committedBy:basraState.committedBy!==undefined?basraState.committedBy:null,
         pendingMajorityPoints:0,roundNum:0,winScore:basraState.winScore||120,
         isBot:true,
-        // Carry over any J/7♦ still on table that the server hadn't replaced yet
-        specialReplacements:(basraState.tableCards||[]).filter(c=>_bIsJ(c)||_bIs7d(c)),
+        // Only opening-table J/7♦ the server hadn't replaced yet — never one that was played mid-round
+        specialReplacements:(basraState.pendingSpecials||[]).filter(c=>(basraState.tableCards||[]).includes(c)),
         _dealInProgress:false,
         dealerIdx:((basraState.currentPlayer||0)+1)%2
     };

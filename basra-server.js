@@ -227,8 +227,9 @@ function playCard(room, slotIdx, cardStr, selectedCapture, alreadyRemoved) {
         captureGroup = selectedCapture.map(idx => tableCards[idx]).filter(Boolean);
         if (captureGroup.length !== selectedCapture.length) return { ok: false, error: 'קלף לא על השולחן' };
 
-        // For Jack and 7♦, capture all
-        if (isJack(cardStr) || is7D(cardStr)) {
+        // For Jack and 7♦, capture all. A lone 7♦ on the table can be captured by ANY card (incl. Q/K)
+        const lone7d = tableCards.length === 1 && is7D(tableCards[0]);
+        if (isJack(cardStr) || is7D(cardStr) || lone7d) {
             captureGroup = tableCards.slice();
         } else if (rank === 'Q' || rank === 'K') {
             captureGroup = tableCards.filter(c => cardRank(c) === rank);

@@ -2653,6 +2653,7 @@ function basraStateForPlayer(room, slotIdx) {
         myHand: p.hand,
         tableCards: room.tableCards,
         deckCount: room.deck.length,
+        pendingSpecials: (room.specialReplacements || []).slice(), // opening-table J/7♦ not yet returned to deck
         currentPlayer: room.currentPlayer,
         isMyTurn,
         playerNames: room.slots.map(s => s.name),
@@ -2747,6 +2748,8 @@ function basraStartTimer(room) {
 }
 
 function basraAdvanceTurn(room) {
+    // A card was played — opening-table J/7♦ replacement is over for this round
+    room.specialReplacements = [];
     // Check if all hands empty
     const allHandsEmpty = room.slots.every(sl => sl.hand.length === 0);
     if (allHandsEmpty) {
